@@ -1,6 +1,6 @@
 # StallGate — AI Delivery Risk Diagnostic
 
-**A portfolio governance diagnostic that identifies which organizations are structurally at risk of failing their AI initiatives — built on real U.S. federal government data, not synthetic data.**
+A portfolio governance diagnostic that identifies which organizations are structurally at risk of failing their AI initiatives — built on real U.S. federal government data, not synthetic data.
 
 ## The Problem
 
@@ -22,21 +22,21 @@ From this joined dataset, StallGate computes:
 
 ## Key Finding
 
-**Cost discipline, not schedule discipline, predicts whether AI pilots reach production.** Agencies with low AI stall rates averaged 1.5% of IT projects flagged high cost-variance, versus 10.7% for high-stall agencies — roughly a 7x gap. Schedule variance was nearly identical between the two groups (7.8% vs 8.9%) and did not predict stalling. The common assumption that AI projects stall because they run late is not supported by this data — cost control is the stronger signal.
+**Cost discipline, not schedule discipline, predicts whether AI pilots reach production.** Agencies with low AI stall rates averaged 1.5% of IT projects flagged high cost-variance, versus 10.7% for high-stall agencies roughly a 7x gap. Schedule variance was nearly identical between the two groups (7.8% vs 8.9%) and did not predict stalling. The common assumption that AI projects stall because they run late is not supported by this data cost control is the stronger signal.
 
 ## Project Management Layer
 
 Beyond the analysis, StallGate translates findings into standard PM governance artifacts:
 
-- **Pseudo-CPI/SPI** — cost/schedule performance proxies in EVM-style vocabulary (explicitly labeled as proxies, not true earned-value accounting, since the government doesn't publish planned-value/earned-value data at this granularity)
-- **RAID Log** — a structured Risk/Assumption/Issue/Dependency register on the five highest-risk agencies
-- **Stage-Gate Criteria** — four evidence-backed governance rules (e.g., "do not advance pilot to production if cost variance exceeds 5% of the portfolio") derived directly from what separates low-stall agencies from high-stall ones in the data
+- **Pseudo-CPI/SPI**  cost/schedule performance proxies in EVM-style vocabulary (explicitly labeled as proxies, not true earned-value accounting, since the government doesn't publish planned-value/earned-value data at this granularity)
+- **RAID Log**  a structured Risk/Assumption/Issue/Dependency register on the five highest-risk agencies
+- **Stage-Gate Criteria**  four evidence-backed governance rules (e.g., "do not advance pilot to production if cost variance exceeds 5% of the portfolio") derived directly from what separates low-stall agencies from high-stall ones in the data
 
 
 ## Data Sources
 
-- U.S. Federal IT Dashboard — itdashboard.gov (FY2025 agency-level CSV downloads)
-- 2024 Federal AI Use Case Inventory — OMB, published per Executive Order requirements
+- U.S. Federal IT Dashboard  itdashboard.gov (FY2025 agency-level CSV downloads)
+- 2024 Federal AI Use Case Inventory  OMB, published per Executive Order requirements
 
 ## Limitations
 
