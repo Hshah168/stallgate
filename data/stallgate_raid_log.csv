@@ -1,0 +1,6 @@
+Agency,Type,Description,Evidence,Confidence
+Department of State,Risk,94% AI stall rate combined with elevated schedule variance (20.7%) suggests pilots are not progressing past initial development stages,"34 total AI use cases, 32 stalled, sched_risk_rate=0.207",High (n=34)
+National Archives and Records Administration,Risk,100% stall rate with no deployed AI use cases despite moderate cost/schedule discipline,"9 total AI use cases, 0 deployed","Medium (n=9) — directional, not conclusive"
+Office of Personnel Management,Assumption,100% stall rate cannot be treated as a stable organizational pattern given sample size,Only 2 total AI use cases recorded,"Low (n=2) — flagged, not actionable without more data"
+Department of the Interior,Risk,"92% stall rate on the largest AI portfolio in the dataset — indicates a scaling problem, not a pilot-stage problem","180 total AI use cases, 166 stalled, cost_risk_rate=0.145",High (n=180)
+Department of Commerce,Issue,Highest cost variance in dataset (22.9% of projects flagged High) combined with 85% stall rate — cost overruns may be contributing directly to stalled delivery,"54 total AI use cases, cost_risk_rate=0.229, stall_rate=0.852",High (n=54)

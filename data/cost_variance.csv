@@ -1,0 +1,79 @@
+agencyCode,agencyName,fiscalYear,costVariance,numberOfProjects,DataAsOf
+005,"Department of Agriculture",2025,Low,1409,09/11/2024
+005,"Department of Agriculture",2025,Medium,20,09/11/2024
+005,"Department of Agriculture",2025,High,28,09/11/2024
+006,"Department of Commerce",2025,Low,257,09/11/2024
+006,"Department of Commerce",2025,Medium,73,09/11/2024
+006,"Department of Commerce",2025,High,98,09/11/2024
+007,"Department of Defense",2025,Low,32,09/11/2024
+007,"Department of Defense",2025,Medium,0,09/11/2024
+007,"Department of Defense",2025,High,6,09/11/2024
+009,"Department of Health and Human Services",2025,Low,803,09/11/2024
+009,"Department of Health and Human Services",2025,Medium,26,09/11/2024
+009,"Department of Health and Human Services",2025,High,14,09/11/2024
+010,"Department of the Interior",2025,Low,51,09/11/2024
+010,"Department of the Interior",2025,Medium,8,09/11/2024
+010,"Department of the Interior",2025,High,10,09/11/2024
+011,"Department of Justice",2025,Low,158,09/11/2024
+011,"Department of Justice",2025,Medium,17,09/11/2024
+011,"Department of Justice",2025,High,14,09/11/2024
+012,"Department of Labor",2025,Low,106,09/11/2024
+012,"Department of Labor",2025,Medium,21,09/11/2024
+012,"Department of Labor",2025,High,7,09/11/2024
+014,"Department of State",2025,Low,21,09/11/2024
+014,"Department of State",2025,Medium,4,09/11/2024
+014,"Department of State",2025,High,4,09/11/2024
+015,"Department of the Treasury",2025,Low,210,09/11/2024
+015,"Department of the Treasury",2025,Medium,57,09/11/2024
+015,"Department of the Treasury",2025,High,50,09/11/2024
+016,"Social Security Administration",2025,Low,6,09/11/2024
+016,"Social Security Administration",2025,Medium,3,09/11/2024
+016,"Social Security Administration",2025,High,0,09/11/2024
+018,"Department of Education",2025,Low,159,09/11/2024
+018,"Department of Education",2025,Medium,7,09/11/2024
+018,"Department of Education",2025,High,7,09/11/2024
+019,"Department of Energy",2025,Low,66,09/11/2024
+019,"Department of Energy",2025,Medium,26,09/11/2024
+019,"Department of Energy",2025,High,39,09/11/2024
+020,"Environmental Protection Agency",2025,Low,199,09/11/2024
+020,"Environmental Protection Agency",2025,Medium,55,09/11/2024
+020,"Environmental Protection Agency",2025,High,59,09/11/2024
+021,"Department of Transportation",2025,Low,255,09/11/2024
+021,"Department of Transportation",2025,Medium,62,09/11/2024
+021,"Department of Transportation",2025,High,59,09/11/2024
+023,"General Services Administration",2025,Low,298,09/11/2024
+023,"General Services Administration",2025,Medium,6,09/11/2024
+023,"General Services Administration",2025,High,12,09/11/2024
+024,"Department of Homeland Security",2025,Low,272,09/11/2024
+024,"Department of Homeland Security",2025,Medium,32,09/11/2024
+024,"Department of Homeland Security",2025,High,38,09/11/2024
+025,"Department of Housing and Urban Development",2025,Low,19,09/11/2024
+025,"Department of Housing and Urban Development",2025,Medium,3,09/11/2024
+025,"Department of Housing and Urban Development",2025,High,0,09/11/2024
+026,"National Aeronautics and Space Administration",2025,Low,111,09/11/2024
+026,"National Aeronautics and Space Administration",2025,Medium,2,09/11/2024
+026,"National Aeronautics and Space Administration",2025,High,1,09/11/2024
+027,"Office of Personnel Management",2025,Low,140,09/11/2024
+027,"Office of Personnel Management",2025,Medium,6,09/11/2024
+027,"Office of Personnel Management",2025,High,1,09/11/2024
+028,"Small Business Administration",2025,Low,80,09/11/2024
+028,"Small Business Administration",2025,Medium,0,09/11/2024
+028,"Small Business Administration",2025,High,2,09/11/2024
+029,"Department of Veterans Affairs",2025,Low,115,09/11/2024
+029,"Department of Veterans Affairs",2025,Medium,23,09/11/2024
+029,"Department of Veterans Affairs",2025,High,11,09/11/2024
+184,"U.S. Agency for International Development",2025,Low,5,09/11/2024
+184,"U.S. Agency for International Development",2025,Medium,1,09/11/2024
+184,"U.S. Agency for International Development",2025,High,3,09/11/2024
+202,"U.S. Army Corps of Engineers",2025,Low,7,09/11/2024
+202,"U.S. Army Corps of Engineers",2025,Medium,1,09/11/2024
+202,"U.S. Army Corps of Engineers",2025,High,0,09/11/2024
+393,"National Archives and Records Administration",2025,Low,21,09/11/2024
+393,"National Archives and Records Administration",2025,Medium,4,09/11/2024
+393,"National Archives and Records Administration",2025,High,3,09/11/2024
+422,"National Science Foundation",2025,Low,16,09/11/2024
+422,"National Science Foundation",2025,Medium,1,09/11/2024
+422,"National Science Foundation",2025,High,0,09/11/2024
+429,"Nuclear Regulatory Commission",2025,Low,41,09/11/2024
+429,"Nuclear Regulatory Commission",2025,Medium,8,09/11/2024
+429,"Nuclear Regulatory Commission",2025,High,1,09/11/2024

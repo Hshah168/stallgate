@@ -1,0 +1,49 @@
+agencyCode,agencyName,targetMet,count,percent,fiscalYear,DataAsOf
+006,"Department of Commerce",Met,1068,92.47,2025,09/11/2024
+006,"Department of Commerce","Not Met",87,7.53,2025,09/11/2024
+024,"Department of Homeland Security",Met,1751,84.84,2025,09/11/2024
+024,"Department of Homeland Security","Not Met",313,15.16,2025,09/11/2024
+007,"Department of Defense",Met,797,79.38,2025,09/11/2024
+007,"Department of Defense","Not Met",207,20.62,2025,09/11/2024
+021,"Department of Transportation",Met,2322,85.27,2025,09/11/2024
+021,"Department of Transportation","Not Met",401,14.73,2025,09/11/2024
+018,"Department of Education",Met,2176,90.52,2025,09/11/2024
+018,"Department of Education","Not Met",228,9.48,2025,09/11/2024
+020,"Environmental Protection Agency",Met,1278,91.88,2025,09/11/2024
+020,"Environmental Protection Agency","Not Met",113,8.12,2025,09/11/2024
+019,"Department of Energy",Met,696,94.82,2025,09/11/2024
+019,"Department of Energy","Not Met",38,5.18,2025,09/11/2024
+023,"General Services Administration",Met,1916,96.14,2025,09/11/2024
+023,"General Services Administration","Not Met",77,3.86,2025,09/11/2024
+009,"Department of Health and Human Services",Met,9150,96.13,2025,09/11/2024
+009,"Department of Health and Human Services","Not Met",368,3.87,2025,09/11/2024
+025,"Department of Housing and Urban Development",Met,10,100,2025,09/11/2024
+025,"Department of Housing and Urban Development","Not Met",0,0,2025,09/11/2024
+010,"Department of the Interior",Met,1812,87.66,2025,09/11/2024
+010,"Department of the Interior","Not Met",255,12.34,2025,09/11/2024
+011,"Department of Justice",Met,1540,91.89,2025,09/11/2024
+011,"Department of Justice","Not Met",136,8.11,2025,09/11/2024
+012,"Department of Labor",Met,869,97.31,2025,09/11/2024
+012,"Department of Labor","Not Met",24,2.69,2025,09/11/2024
+429,"Nuclear Regulatory Commission",Met,693,97.06,2025,09/11/2024
+429,"Nuclear Regulatory Commission","Not Met",21,2.94,2025,09/11/2024
+422,"National Science Foundation",Met,341,99.42,2025,09/11/2024
+422,"National Science Foundation","Not Met",2,0.58,2025,09/11/2024
+027,"Office of Personnel Management",Met,379,77.35,2025,09/11/2024
+027,"Office of Personnel Management","Not Met",111,22.65,2025,09/11/2024
+028,"Small Business Administration",Met,746,91.76,2025,09/11/2024
+028,"Small Business Administration","Not Met",67,8.24,2025,09/11/2024
+014,"Department of State",Met,870,88.32,2025,09/11/2024
+014,"Department of State","Not Met",115,11.68,2025,09/11/2024
+015,"Department of the Treasury",Met,5094,88.89,2025,09/11/2024
+015,"Department of the Treasury","Not Met",637,11.11,2025,09/11/2024
+184,"U.S. Agency for International Development",Met,270,95.74,2025,09/11/2024
+184,"U.S. Agency for International Development","Not Met",12,4.26,2025,09/11/2024
+005,"Department of Agriculture",Met,10760,95.58,2025,09/11/2024
+005,"Department of Agriculture","Not Met",498,4.42,2025,09/11/2024
+029,"Department of Veterans Affairs",Met,1100,82.52,2025,09/11/2024
+029,"Department of Veterans Affairs","Not Met",233,17.48,2025,09/11/2024
+202,"U.S. Army Corps of Engineers",Met,234,97.1,2025,09/11/2024
+202,"U.S. Army Corps of Engineers","Not Met",7,2.9,2025,09/11/2024
+393,"National Archives and Records Administration",Met,276,92.62,2025,09/11/2024
+393,"National Archives and Records Administration","Not Met",22,7.38,2025,09/11/2024
