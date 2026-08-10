@@ -1,6 +1,6 @@
 # StallGate: AI Delivery Risk Diagnostic
 
-A portfolio governance diagnostic that identifies which organizations are structurally at risk of failing their AI initiatives — built on real U.S. federal government data, not synthetic data.
+A portfolio governance diagnostic that identifies which organizations are structurally at risk of failing their AI initiatives, built on real U.S. federal government data, not synthetic data.
 
 ## The Problem
 
