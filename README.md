@@ -10,15 +10,15 @@ Industry estimates put AI project failure rates near 80%, roughly double the fai
 
 StallGate joins two real, independently published federal datasets by agency:
 
-1. **[Federal IT Dashboard](https://www.itdashboard.gov)** — cost variance, schedule variance, CIO risk ratings, and performance metrics across 700+ major federal IT investments.
-2. **[Federal AI Use Case Inventory](https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory)** — 1,757 real AI initiatives across federal agencies, including deployment stage (pilot, development, production, retired).
+1. **[Federal IT Dashboard](https://www.itdashboard.gov)**: cost variance, schedule variance, CIO risk ratings, and performance metrics across 700+ major federal IT investments.
+2. **[Federal AI Use Case Inventory](https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory)**: 1,757 real AI initiatives across federal agencies, including deployment stage (pilot, development, production, retired).
 
 From this joined dataset, StallGate computes:
 
-- **AI Stall Rate** — the share of an agency's AI use cases still stuck pre-production
-- **A composite AI Delivery Risk Index** — a 4-component score (cost risk, schedule risk, performance miss rate, stall rate)
-- **Three risk archetypes** via k-means clustering — *Systemic Strain*, *Cost-Driven Risk*, and *Mixed Signal*
-- **A confidence flag** on every finding, based on sample size, so thin-data agencies (e.g., n=2) aren't presented with the same certainty as well-sampled ones (e.g., n=180)
+- **AI Stall Rate** : the share of an agency's AI use cases still stuck pre-production
+- **A composite AI Delivery Risk Index** : a 4-component score (cost risk, schedule risk, performance miss rate, stall rate)
+- **Three risk archetypes** via k-means clustering : *Systemic Strain*, *Cost-Driven Risk*, and *Mixed Signal*
+- **A confidence flag**: on every finding, based on sample size, so thin-data agencies (e.g., n=2) aren't presented with the same certainty as well-sampled ones (e.g., n=180)
 
 ## Key Finding
 
